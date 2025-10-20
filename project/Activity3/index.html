@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity 3 - Tomas B. Perez Jr</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 20px;
+        }
+
+        .card {
+            width: 320px;
+            text-align: center;
+            background: #fff;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+        }
+
+        .card img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #667eea;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover img {
+            transform: scale(1.1);
+        }
+
+        .card h2 {
+            margin-top: 20px;
+            color: #2c3e50;
+            font-size: 24px;
+        }
+
+        .card p {
+            margin-top: 15px;
+            color: #555;
+            line-height: 1.6;
+            font-size: 16px;
+            opacity: 0;
+            max-height: 0;
+            overflow: hidden;
+            transition: opacity 0.4s ease, max-height 0.4s ease, margin-top 0.4s ease;
+        }
+
+        .card:hover p {
+            opacity: 1;
+            max-height: 200px;
+            margin-top: 20px;
+        }
+
+        .card::before {
+            content: "Hover to see more";
+            display: block;
+            margin-top: 15px;
+            color: #999;
+            font-size: 14px;
+            font-style: italic;
+            transition: opacity 0.3s ease;
+        }
+
+        .card:hover::before {
+            opacity: 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            body {
+                padding: 15px;
+            }
+
+            .card {
+                width: 280px;
+                padding: 25px;
+            }
+
+            .card img {
+                width: 130px;
+                height: 130px;
+            }
+
+            .card h2 {
+                font-size: 22px;
+            }
+
+            .card p {
+                font-size: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+
+            .card {
+                width: 100%;
+                max-width: 300px;
+                padding: 20px;
+            }
+
+            .card img {
+                width: 110px;
+                height: 110px;
+                border: 3px solid #667eea;
+            }
+
+            .card h2 {
+                font-size: 20px;
+                margin-top: 15px;
+            }
+
+            .card p {
+                font-size: 14px;
+                line-height: 1.5;
+            }
+
+            .card::before {
+                font-size: 12px;
+                margin-top: 12px;
+            }
+        }
+
+        /* Touch devices - show text always on small screens */
+        @media (max-width: 480px) {
+            .card p {
+                opacity: 1;
+                max-height: 200px;
+                margin-top: 15px;
+            }
+
+            .card::before {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="../../pic/12.jpg" alt="Tomas B. Perez Jr">
+        <h2>Tomas B. Perez Jr</h2>
+        <p>I am an IT Student focused on web development skills, experience, and contributing to the tech field. Passionate about creating modern and responsive web applications.</p>
+    </div>
+</body>
+</html>
